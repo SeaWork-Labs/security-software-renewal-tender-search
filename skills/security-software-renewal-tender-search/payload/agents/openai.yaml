@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "安全软件续费采购招投标商机搜索"
+display_name_en: "Security Software Renewal Tender Search"
+short_description: "搜索安全软件续费采购商机并标注证据"
+description: "搜索安全软件续费采购公告，区分明确续费与待核验线索。"
+default_prompt: "使用 $security-software-renewal-tender-search 搜索安全软件续费采购招投标商机搜索，保留来源与续费证据。"
+examples_zh:
+  - "查全国近30天安全软件续费采购招标和中标公告，先展示第一页。"
+  - "查广东近30天杀毒软件授权续费的采购公告，标明续费证据和原文链接。"
+  - "核验我提供的安全软件采购公告，区分明确续费、首次采购与待核验信息。"
+examples_en:
+  - "Find nationwide security software renewal tenders and awards from the last 30 days, starting with page one."
+  - "Find Guangdong antivirus license renewal procurement notices from the last 30 days, with renewal evidence and source links."
+  - "Review my security software procurement notice and distinguish confirmed renewals, first purchases, and items needing verification."
+interface:
+  display_name: "安全软件续费采购招投标商机搜索"
+  short_description: "搜索安全软件续费采购商机并标注证据"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $security-software-renewal-tender-search 搜索安全软件续费采购招投标商机搜索，保留来源与续费证据。"
